@@ -1,0 +1,7 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  # Replace with the backend URL after Render deploy (e.g. https://your-service.onrender.com)
+  VITE_API_URL = ""

@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: localinventory-backend
+    env: node
+    plan: free
+    region: oregon
+    branch: main
+    buildCommand: npm install
+    startCommand: npm start
+# Set the OPENROUTER_API_KEY in the Render dashboard (Environment > Environment Variables) — do NOT commit the key to the repo.
